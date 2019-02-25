@@ -1,10 +1,10 @@
 hgrid file include all the rho, psi, u, v, dx, dy, area information.
 
 The relationship is described here [https://gist.github.com/adcroft/c1e207024fe1189b43dddc5f1fe7dd6c](https://gist.github.com/adcroft/c1e207024fe1189b43dddc5f1fe7dd6c)
-```
+
 Mosaic grid specification
 A mosaic grid specification makes use of a "supergrid" which is a simple grid which is an integer refinement of the target model grid. The grid specification provides the bare minimum metrics for the supergrid cells which can be combined by aggregation to obtain the appropriate metrics for the model grid. A logically rectangular grid (LRG) mosaic specification will contain
-
+```
 ni - Number of columns in x-direction
 nj - Number of rows in y-direction
 x[nj+1,ni+1] - x-coordinate of the grid vertices
@@ -12,7 +12,7 @@ y[nj+1,ni+1] - y-coordinate of the grid vertices
 area[nj,ni] - area of each cell
 dx[nj+1,ni] - length of the edges of constant j-index
 dy[nj,ni+1] - length of the edges of constant -index
-Fig. 3 shows a super grid which overlays the model grid in Figs 1 and 2a with a refinement factor of 2. For orthogonal grids, we can see that the quantities in Fig. 2a can be found by summing pairs of quantities in Fig. 3.
+```
 
 Notes:
 
@@ -22,7 +22,7 @@ For an x-periodic domain, the x,y and $\Delta y$ data along the left and right e
 Similar for a y-periodic domain (unusual in global models), the x,y and $\Delta x$ data along the top and bottom edges should be identical data.
 Mosaic index relationship to model index
 The refined resolution of a mosaic with respect to a model grid means one needs to calculate relative indices. Using a python index convention that starts at 0, netcdf index-order (j,i) and assuming a refinement factor of 2:
-
+```
 The x,y location of h[j,i] is at x[2j+1,2i+1],y[2j+1,2i+1]
 so that h[0,0] is at x[1,1],y[1,1],  h[0,1] is at x[1,3],y[1,3], etc.
 The x,y location of q[j,i] is at x[2j,2i],y[2j,2i]
@@ -51,6 +51,7 @@ The area of a u-cell, centered at u[j,i] is areaCu[j,i] = area[2j,2i-1] + area[2
 The area of a v-cell, centered at v[j,i] is areaCv[j,i] = area[2j-1,2i] + area[2j-1,2i+1] + area[2j,2i] + area[2j,2i+1]
 (note periodic wrapping of j-index is needed)
 ```
+
 Another one is here. This change ROMS grid to MOM6 hgrid
 ```
 lon[::2,::2] = nc.variables['lon_psi'][:,:] # Cell corners
