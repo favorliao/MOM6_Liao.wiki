@@ -784,3 +784,140 @@ data:
 </details>
   
 
+## obc.nc
+
+<details><summary>ncdump details</summary>
+<p>
+
+
+```
+[enhuil@tigressdata2: output_woa13]$ ncdump -h all_indianocean_obc_woa13.nc
+netcdf all_indianocean_obc_woa13 {
+dimensions:
+	nx_segment_001 = 857 ;
+	ny_segment_001 = 1 ;
+	nx_segment_002 = 857 ;
+	ny_segment_002 = 1 ;
+	nx_segment_003 = 1 ;
+	ny_segment_003 = 513 ;
+	nz_segment_002_temp = 57 ;
+	nz_segment_001_temp = 57 ;
+	nz_segment_003_temp = 57 ;
+	nz_segment_002_salt = 57 ;
+	nz_segment_001_salt = 57 ;
+	nz_segment_003_salt = 57 ;
+	nz_segment_002_u = 57 ;
+	nz_segment_002_v = 57 ;
+	nz_segment_001_u = 57 ;
+	nz_segment_001_v = 57 ;
+	nz_segment_003_u = 57 ;
+	nz_segment_003_v = 57 ;
+	time = UNLIMITED ; // (12 currently)
+variables:
+	int nx_segment_001(nx_segment_001) ;
+		nx_segment_001:cartesian_axis = "X" ;
+	int ny_segment_001(ny_segment_001) ;
+		ny_segment_001:cartesian_axis = "Y" ;
+	int nx_segment_002(nx_segment_002) ;
+		nx_segment_002:cartesian_axis = "X" ;
+	int ny_segment_002(ny_segment_002) ;
+		ny_segment_002:cartesian_axis = "Y" ;
+	int nx_segment_003(nx_segment_003) ;
+		nx_segment_003:cartesian_axis = "X" ;
+	int ny_segment_003(ny_segment_003) ;
+		ny_segment_003:cartesian_axis = "Y" ;
+	int nz_segment_002_temp(nz_segment_002_temp) ;
+		nz_segment_002_temp:cartesian_axis = "Z" ;
+	int nz_segment_001_temp(nz_segment_001_temp) ;
+		nz_segment_001_temp:cartesian_axis = "Z" ;
+	int nz_segment_003_temp(nz_segment_003_temp) ;
+		nz_segment_003_temp:cartesian_axis = "Z" ;
+	int nz_segment_002_salt(nz_segment_002_salt) ;
+		nz_segment_002_salt:cartesian_axis = "Z" ;
+	int nz_segment_001_salt(nz_segment_001_salt) ;
+		nz_segment_001_salt:cartesian_axis = "Z" ;
+	int nz_segment_003_salt(nz_segment_003_salt) ;
+		nz_segment_003_salt:cartesian_axis = "Z" ;
+	int nz_segment_002_u(nz_segment_002_u) ;
+		nz_segment_002_u:cartesian_axis = "Z" ;
+	int nz_segment_002_v(nz_segment_002_v) ;
+		nz_segment_002_v:cartesian_axis = "Z" ;
+	int nz_segment_001_u(nz_segment_001_u) ;
+		nz_segment_001_u:cartesian_axis = "Z" ;
+	int nz_segment_001_v(nz_segment_001_v) ;
+		nz_segment_001_v:cartesian_axis = "Z" ;
+	int nz_segment_003_u(nz_segment_003_u) ;
+		nz_segment_003_u:cartesian_axis = "Z" ;
+	int nz_segment_003_v(nz_segment_003_v) ;
+		nz_segment_003_v:cartesian_axis = "Z" ;
+	double time(time) ;
+		time:units = "days since 1900-01-01" ;
+		time:calendar = "gregorian" ;
+	double lon_segment_001(ny_segment_001, nx_segment_001) ;
+	double lat_segment_001(ny_segment_001, nx_segment_001) ;
+	double ilist_segment_001(ny_segment_001, nx_segment_001) ;
+		ilist_segment_001:orientation = 0 ;
+	double jlist_segment_001(ny_segment_001, nx_segment_001) ;
+		jlist_segment_001:orientation = 0 ;
+	double lon_segment_002(ny_segment_002, nx_segment_002) ;
+	double lat_segment_002(ny_segment_002, nx_segment_002) ;
+	double ilist_segment_002(ny_segment_002, nx_segment_002) ;
+		ilist_segment_002:orientation = 0 ;
+	double jlist_segment_002(ny_segment_002, nx_segment_002) ;
+		jlist_segment_002:orientation = 0 ;
+	double lon_segment_003(ny_segment_003, nx_segment_003) ;
+	double lat_segment_003(ny_segment_003, nx_segment_003) ;
+	double ilist_segment_003(ny_segment_003, nx_segment_003) ;
+		ilist_segment_003:orientation = 1 ;
+	double jlist_segment_003(ny_segment_003, nx_segment_003) ;
+		jlist_segment_003:orientation = 1 ;
+	double temp_segment_002(time, nz_segment_002_temp, ny_segment_002, nx_segment_002) ;
+	double vc_temp_segment_002(time, nz_segment_002_temp, ny_segment_002, nx_segment_002) ;
+	double dz_temp_segment_002(time, nz_segment_002_temp, ny_segment_002, nx_segment_002) ;
+	double temp_segment_001(time, nz_segment_001_temp, ny_segment_001, nx_segment_001) ;
+	double vc_temp_segment_001(time, nz_segment_001_temp, ny_segment_001, nx_segment_001) ;
+	double dz_temp_segment_001(time, nz_segment_001_temp, ny_segment_001, nx_segment_001) ;
+	double temp_segment_003(time, nz_segment_003_temp, ny_segment_003, nx_segment_003) ;
+	double vc_temp_segment_003(time, nz_segment_003_temp, ny_segment_003, nx_segment_003) ;
+	double dz_temp_segment_003(time, nz_segment_003_temp, ny_segment_003, nx_segment_003) ;
+	double salt_segment_002(time, nz_segment_002_salt, ny_segment_002, nx_segment_002) ;
+	double vc_salt_segment_002(time, nz_segment_002_salt, ny_segment_002, nx_segment_002) ;
+	double dz_salt_segment_002(time, nz_segment_002_salt, ny_segment_002, nx_segment_002) ;
+	double salt_segment_001(time, nz_segment_001_salt, ny_segment_001, nx_segment_001) ;
+	double vc_salt_segment_001(time, nz_segment_001_salt, ny_segment_001, nx_segment_001) ;
+	double dz_salt_segment_001(time, nz_segment_001_salt, ny_segment_001, nx_segment_001) ;
+	double salt_segment_003(time, nz_segment_003_salt, ny_segment_003, nx_segment_003) ;
+	double vc_salt_segment_003(time, nz_segment_003_salt, ny_segment_003, nx_segment_003) ;
+	double dz_salt_segment_003(time, nz_segment_003_salt, ny_segment_003, nx_segment_003) ;
+	double zeta_segment_002(time, ny_segment_002, nx_segment_002) ;
+	double zeta_segment_001(time, ny_segment_001, nx_segment_001) ;
+	double zeta_segment_003(time, ny_segment_003, nx_segment_003) ;
+	double u_segment_002(time, nz_segment_002_u, ny_segment_002, nx_segment_002) ;
+	double v_segment_002(time, nz_segment_002_v, ny_segment_002, nx_segment_002) ;
+	double vc_u_segment_002(time, nz_segment_002_u, ny_segment_002, nx_segment_002) ;
+	double vc_v_segment_002(time, nz_segment_002_v, ny_segment_002, nx_segment_002) ;
+	double dz_u_segment_002(time, nz_segment_002_u, ny_segment_002, nx_segment_002) ;
+	double dz_v_segment_002(time, nz_segment_002_v, ny_segment_002, nx_segment_002) ;
+	double u_segment_001(time, nz_segment_001_u, ny_segment_001, nx_segment_001) ;
+	double v_segment_001(time, nz_segment_001_v, ny_segment_001, nx_segment_001) ;
+	double vc_u_segment_001(time, nz_segment_001_u, ny_segment_001, nx_segment_001) ;
+	double vc_v_segment_001(time, nz_segment_001_v, ny_segment_001, nx_segment_001) ;
+	double dz_u_segment_001(time, nz_segment_001_u, ny_segment_001, nx_segment_001) ;
+	double dz_v_segment_001(time, nz_segment_001_v, ny_segment_001, nx_segment_001) ;
+	double u_segment_003(time, nz_segment_003_u, ny_segment_003, nx_segment_003) ;
+	double v_segment_003(time, nz_segment_003_v, ny_segment_003, nx_segment_003) ;
+	double vc_u_segment_003(time, nz_segment_003_u, ny_segment_003, nx_segment_003) ;
+	double vc_v_segment_003(time, nz_segment_003_v, ny_segment_003, nx_segment_003) ;
+	double dz_u_segment_003(time, nz_segment_003_u, ny_segment_003, nx_segment_003) ;
+	double dz_v_segment_003(time, nz_segment_003_v, ny_segment_003, nx_segment_003) ;
+
+// global attributes:
+		:description = "" ;
+		:history = "Tue Mar 12 17:03:00 2019: ncrcat indianocean_obc_woa13_m01.nc indianocean_obc_woa13_m02.nc indianocean_obc_woa13_m03.nc indianocean_obc_woa13_m04.nc indianocean_obc_woa13_m05.nc indianocean_obc_woa13_m06.nc indianocean_obc_woa13_m07.nc indianocean_obc_woa13_m08.nc indianocean_obc_woa13_m09.nc indianocean_obc_woa13_m10.nc indianocean_obc_woa13_m11.nc indianocean_obc_woa13_m12.nc all_indianocean_obc_woa13.nc" ;
+		:NCO = "\"4.5.4\"" ;
+		:nco_openmp_thread_number = 1 ;
+}
+```
+
+</p>
+</details>
