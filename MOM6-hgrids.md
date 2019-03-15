@@ -64,5 +64,4 @@ lat[1::2,::2] = nc.variables['lat_u'][1:-1,:] # U-points (drop outside row)
 lat[::2,1::2] = nc.variables['lat_v'][:,1:-1] # V-points (drop outside column)
 ```
 [https://github.com/ESMG/ESMG-configs/blob/dev/esmg/CCS1/preprocessing/CreateFMSgridTopo.py](https://github.com/ESMG/ESMG-configs/blob/dev/esmg/CCS1/preprocessing/CreateFMSgridTopo.py)
-![fig to show the rho psi u v in the hgrid](https://drive.google.com/file/d/1kOza7LiWnEhZ0h8MiwsdFQnz-DqMAZ-u/view?usp=sharing)
-
+![fig to show the rho psi u v in the hgrid](https://user-images.githubusercontent.com/33878208/54451531-65e13500-4729-11e9-9d38-9ee93399c2a5.jpg)
